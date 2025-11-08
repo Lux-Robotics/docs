@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://docs.luxrobotics.io
+
+# Sitemaps
+Sitemap: https://docs.luxrobotics.io/sitemap.xml
